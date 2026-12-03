@@ -1,0 +1,19 @@
+# Python 3.11.16
+numpy==1.26.4
+scipy==1.17.1
+pandas==3.0.5
+matplotlib==3.11.1
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+torch==2.15.0
+torchvision==0.29.2
+pytubefix==11.2.1
+tqdm==4.70.1
+protobuf==4.25.9
+scikit-learn==1.9.0
+viser==1.1.1
+pillow==11.1.0
+websockets==16.1.1
+rich==14.3.4
+imageio==2.38.1
+networkx==3.6.1
